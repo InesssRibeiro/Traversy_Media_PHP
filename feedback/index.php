@@ -41,16 +41,14 @@
     }
   }
 
-  echo $nameErr;
-  echo $name;
 ?>
     
 
-<div class="container d-flex flex-column align-items-center justify-content-center">
-  <img src="/php-crash/feedback/img/logo.png" class="w-25 mb-3" alt="">
+<div class="container shadow w-50 d-flex p-4 mt-5 rounded flex-column align-items-center justify-content-center">
+  <img src="/Traversy_Media_PHP/feedback/img/logo.jpg" class="w-25 mb-3" alt="">
   
   <h2 class="text-center">Feedback</h2>
-  <p class="lead text-center">Leave feedback for Traversy Media</p>
+  <p class="lead text-center">Leave feedback for Aurea App</p>
   
   <form action="<?php echo htmlspecialchars($_SERVER['PHP_SELF']); ?>" method="POST" class="mt-4 w-75">
     <div class="mb-3">
@@ -78,7 +76,7 @@
     </div>
     
     <div class="mb-3">
-      <input type="submit" name="submit" value="Send" class="btn btn-dark w-100">
+      <input type="submit" name="submit" value="Send" class="btn w-100">
     </div>
   </form>
 </div>

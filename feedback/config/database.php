@@ -1,8 +1,8 @@
 <?php
-    define('DB_HOST', 'localhost');
-    define('DB_USER', 'Inês');
-    define('DB_PASS', '12345'); //pass falsa
-    define('DB_NAME', 'php_dev');
+    define('DB_HOST', 'sql113.infinityfree.com');
+    define('DB_USER', 'if0_39963739');
+    define('DB_PASS', 'lkVKAGPTPAi30'); //pass falsa, .env file incluirá estas
+    define('DB_NAME', 'if0_39963739_aurea_feedback_form');
 
 $conn = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
 

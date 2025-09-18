@@ -6,7 +6,7 @@
   $feedback = mysqli_fetch_all($result, MYSQLI_ASSOC)
 ?>
    
-    <h2 class="text-center">Past Feedback</h2>
+    <h2 class="text-center mt-5">Our Satisfied Customers</h2>
 
     <?php if(empty($feedback)): ?>
       <p class="lead mt-3">There is no feedback.</p>
